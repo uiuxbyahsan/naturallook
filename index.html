@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NaturalLook — Semi Permanent Brows &amp; Skin, Bradford</title>
+<meta name="description" content="NaturalLook, Bradford — transforming brows and skin with precision and care. 6+ years' experience, 2,000+ happy clients. Take the pre-consultation quiz and book your brow appointment." />
+<meta name="theme-color" content="#2e2620" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --stone:#f4f1ec; --sand:#e9e2d7; --paper:#fffdf9; --espresso:#2b241e; --ink2:#5b5044;
+    --taupe:#8a7b6b; --camel:#b2946a; --camel-d:#977a52; --cream:#faf6ef;
+    --muted:#786b5d; --muted2:#9c8f80; --line:rgba(43,36,30,.13); --line-l:rgba(43,36,30,.07);
+    --rad:16px; --rad-lg:28px; --max:1180px; --shadow:0 30px 60px -32px rgba(60,48,36,.3);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--stone);color:var(--espresso);font-family:"Jost",system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1.08}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,44px)}
+  .kicker{font-family:"Jost";font-weight:600;font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--camel-d)}
+
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:"Jost";font-weight:600;font-size:.92rem;letter-spacing:.02em;padding:.95em 1.7em;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,box-shadow .25s,color .25s}
+  .btn-camel{background:linear-gradient(135deg,var(--camel),var(--camel-d));color:#fff;box-shadow:0 14px 30px -14px rgba(151,122,82,.55)}
+  .btn-camel:hover{transform:translateY(-3px);box-shadow:0 20px 40px -14px rgba(151,122,82,.7)}
+  .btn-ink{background:var(--espresso);color:var(--cream)}
+  .btn-ink:hover{transform:translateY(-3px);background:#1d1813}
+  .btn-ghost{background:transparent;color:var(--espresso);border-color:var(--line)}
+  .btn-ghost:hover{background:rgba(43,36,30,.05);transform:translateY(-3px)}
+
+  .mark{display:flex;flex-direction:column;line-height:1}
+  .mark b{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.55rem;letter-spacing:.04em;color:var(--espresso)}
+  .mark span{font-family:"Jost";font-weight:500;font-size:.56rem;letter-spacing:.42em;text-transform:uppercase;color:var(--camel-d);margin-top:1px}
+
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(244,241,236,.84);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  header.nav.scrolled{border-color:var(--line);background:rgba(244,241,236,.96)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:82px}
+  nav.links{display:flex;gap:2.1rem;align-items:center}
+  nav.links a{font-size:.88rem;color:var(--ink2);font-weight:500;transition:color .2s;position:relative}
+  nav.links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--camel);transition:width .25s}
+  nav.links a:hover{color:var(--espresso)}nav.links a:hover::after{width:100%}
+  .nav-cta{display:flex;align-items:center;gap:1rem}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:46px;height:46px;cursor:pointer;color:var(--espresso);align-items:center;justify-content:center}
+  @media(max-width:940px){nav.links{display:none}.burger{display:flex}}
+
+  .hero{position:relative;padding:clamp(60px,8vw,96px) 0 0;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  @media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:2rem}}
+  .hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);font-weight:500;margin:1rem 0 1.1rem}
+  .hero h1 em{font-style:italic;color:var(--camel-d)}
+  .hero p.lead{font-size:clamp(1.05rem,2vw,1.2rem);color:var(--muted);max-width:44ch;margin-bottom:2rem;font-weight:400}
+  .hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+  .hero-stat{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+  .hero-stat .s b{font-family:"Cormorant Garamond";font-weight:600;font-size:2rem;color:var(--espresso);display:block;line-height:1}
+  .hero-stat .s span{font-size:.78rem;color:var(--muted2);letter-spacing:.04em}
+  .hero-media{position:relative}
+  .hero-media .main{border-radius:var(--rad-lg) var(--rad-lg) 0 0;overflow:hidden;background:var(--sand);aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center}
+  .hero-media .main img{width:100%;height:100%;object-fit:cover;object-position:top center}
+
+  .trust{background:var(--espresso);color:var(--cream)}
+  .trust .wrap{display:flex;justify-content:center;gap:2.6rem;flex-wrap:wrap;padding-top:1.3rem;padding-bottom:1.3rem}
+  .trust .ti{display:flex;align-items:center;gap:.6rem;font-size:.85rem}
+  .trust .ti svg{color:var(--camel)}
+
+  section{padding:clamp(70px,9vw,120px) 0}
+  .sec-head{max-width:640px;margin:0 auto 3.2rem;text-align:center}
+  .sec-head.left{margin:0 0 2.6rem;text-align:left}
+  .sec-head h2{font-size:clamp(2.2rem,4.8vw,3.4rem);font-weight:600;margin:.8rem 0 1rem}
+  .sec-head p{color:var(--muted);font-size:1.05rem}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:1.2rem}
+  .svc{background:var(--paper);border:1px solid var(--line-l);border-radius:var(--rad-lg);padding:2.2rem 1.9rem;transition:transform .35s,box-shadow .35s}
+  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .svc .ic{width:56px;height:56px;border-radius:15px;background:rgba(178,148,106,.14);display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem;color:var(--camel-d)}
+  .svc h3{font-size:1.45rem;margin-bottom:.4rem}
+  .svc p{color:var(--muted);font-size:.93rem}
+
+  /* quiz */
+  .quiz{background:linear-gradient(180deg,var(--sand),var(--stone))}
+  .quiz-card{background:var(--paper);border:1px solid var(--line-l);border-radius:var(--rad-lg);padding:clamp(1.8rem,4vw,3rem);box-shadow:var(--shadow);max-width:780px;margin:0 auto}
+  .qprog{display:flex;gap:.4rem;margin-bottom:1.8rem}
+  .qprog .d{height:4px;flex:1;border-radius:4px;background:var(--sand);transition:background .3s}
+  .qprog .d.on{background:var(--camel)}
+  .qstep{display:none}.qstep.on{display:block;animation:fade .4s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .qstep .q{font-family:"Cormorant Garamond";font-weight:600;font-size:1.6rem;margin-bottom:1.2rem}
+  .qopts{display:grid;gap:.6rem}
+  .qopt{border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;cursor:pointer;transition:all .2s;background:var(--cream);font-weight:500;display:flex;justify-content:space-between;align-items:center}
+  .qopt:hover{border-color:var(--camel);background:rgba(178,148,106,.08)}
+  .qopt .ar{color:var(--camel);opacity:0;transition:opacity .2s}
+  .qopt:hover .ar{opacity:1}
+  .qresult{display:none;text-align:center}
+  .qresult.on{display:block;animation:fade .5s ease}
+  .qresult .tag{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--camel-d);font-weight:600}
+  .qresult h3{font-size:2.1rem;margin:.4rem 0 .7rem}
+  .qresult p{color:var(--muted);max-width:52ch;margin:0 auto 1.4rem}
+  .qback{background:none;border:none;color:var(--muted2);font-family:"Jost";font-size:.84rem;cursor:pointer;margin-top:1.2rem}
+  .qback:hover{color:var(--espresso)}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  @media(max-width:720px){.gal{grid-template-columns:1fr 1fr}}
+  .gal figure{border-radius:var(--rad);overflow:hidden;aspect-ratio:1;background:var(--sand)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .gal figure:hover img{transform:scale(1.06)}
+
+  /* contact */
+  .contact{background:var(--espresso);color:var(--cream)}
+  .contact .kicker{color:var(--camel)}
+  .contact h2{color:#fff;font-size:clamp(2rem,4.4vw,3rem)}
+  .c-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  @media(max-width:860px){.c-grid{grid-template-columns:1fr}}
+  .fld{margin-bottom:1rem}
+  .fld label{display:block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--camel);margin-bottom:.4rem;font-weight:600}
+  .fld input,.fld select,.fld textarea{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:.9rem 1rem;color:var(--cream);font-family:inherit;font-size:.95rem;transition:border-color .2s}
+  .fld input::placeholder,.fld textarea::placeholder{color:rgba(250,246,239,.4)}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--camel)}
+  .fld select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23b2946a' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+  .fld select option{color:#2b241e}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:520px){.row2{grid-template-columns:1fr}}
+  .c-info .ci{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.4rem}
+  .c-info .ci .ic{flex:none;width:46px;height:46px;border-radius:13px;background:rgba(178,148,106,.18);color:var(--camel);display:flex;align-items:center;justify-content:center}
+  .c-info .ci b{display:block;font-weight:600;font-size:.9rem;margin-bottom:.15rem}
+  .c-info .ci a,.c-info .ci span{color:rgba(250,246,239,.76);font-size:.92rem}
+  .c-info .ci a:hover{color:var(--camel)}
+  .formnote{display:none;background:rgba(178,148,106,.16);border:1px solid var(--camel);border-radius:12px;padding:1rem;color:var(--camel);font-size:.92rem;margin-bottom:1rem}
+  .formnote.on{display:block}
+
+  footer{background:#1d1813;color:rgba(250,246,239,.66);padding:3.2rem 0 2rem}
+  .f-top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:2.2rem}
+  .f-top .mark b{color:var(--cream)}
+  .f-top p{max-width:32ch;margin-top:.8rem;font-size:.9rem}
+  .f-social{display:flex;gap:.7rem;margin-top:1rem}
+  .f-social a{width:42px;height:42px;border-radius:12px;border:1px solid rgba(250,246,239,.16);display:flex;align-items:center;justify-content:center;color:rgba(250,246,239,.72);transition:all .2s}
+  .f-social a:hover{color:var(--camel);border-color:var(--camel);transform:translateY(-3px)}
+  .f-cols{display:flex;gap:3rem;flex-wrap:wrap}
+  .f-col h5{font-family:"Jost";font-weight:600;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--camel);margin-bottom:.9rem}
+  .f-col a,.f-col span{display:block;color:rgba(250,246,239,.66);font-size:.9rem;margin-bottom:.5rem}
+  .f-col a:hover{color:var(--cream)}
+  .f-bottom{border-top:1px solid rgba(250,246,239,.1);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .no-js .reveal{opacity:1;transform:none}
+
+  .msheet{position:fixed;inset:0;z-index:70;background:var(--stone);display:none;flex-direction:column;padding:2rem clamp(20px,6vw,40px)}
+  .msheet.on{display:flex}
+  .msheet .mtop{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
+  .msheet nav a{font-family:"Cormorant Garamond",serif;font-size:1.9rem;padding:.6rem 0;border-bottom:1px solid var(--line-l)}
+  .mclose{background:none;border:1px solid var(--line);border-radius:10px;width:46px;height:46px;color:var(--espresso);cursor:pointer}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="mark" aria-label="NaturalLook — home"><b>NaturalLook</b><span>Brows · Skin · Bradford</span></a>
+    <nav class="links">
+      <a href="#services">Treatments</a>
+      <a href="#quiz">Pre-consultation</a>
+      <a href="#results">Results</a>
+      <a href="#about">About</a>
+      <a href="#contact">Book</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-camel">Book now</a>
+      <button class="burger" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="msheet" id="msheet">
+  <div class="mtop"><span class="mark"><b>NaturalLook</b></span><button class="mclose" id="mclose" aria-label="Close">✕</button></div>
+  <nav>
+    <a href="#services" class="mlink">Treatments</a>
+    <a href="#quiz" class="mlink">Pre-consultation</a>
+    <a href="#results" class="mlink">Results</a>
+    <a href="#about" class="mlink">About</a>
+    <a href="#contact" class="mlink">Book</a>
+    <a href="tel:+447446153047" class="mlink" style="color:var(--camel-d)">07446 153047</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker reveal">Bradford · Semi Permanent Brows &amp; Skin</span>
+        <h1 class="reveal">Let us worry about your <em>eyebrows</em> — so you never have to again.</h1>
+        <p class="lead reveal">Precision brows and skin treatments that transform your morning routine. Hand-crafted, natural-looking, and tailored entirely to your face.</p>
+        <div class="hero-cta reveal">
+          <a href="#quiz" class="btn btn-camel">Start pre-consultation →</a>
+          <a href="#results" class="btn btn-ghost">See results</a>
+        </div>
+        <div class="hero-stat reveal">
+          <div class="s"><b>6+</b><span>years' experience</span></div>
+          <div class="s"><b>2,000+</b><span>happy clients</span></div>
+          <div class="s"><b>2.8k</b><span>following</span></div>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <div class="main"><img src="assets/portrait.jpg" alt="The artist behind NaturalLook" fetchpriority="high"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <div class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Precision + care, every time</div>
+      <div class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 5 5.6.5-4.3 3.7 1.3 5.5L12 19l-5 2.7 1.3-5.5L4 12.5l5.6-.5z"/></svg> 2,000+ brows transformed</div>
+      <div class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Private Bradford studio</div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Treatments</span>
+        <h2>Brows &amp; skin, perfected.</h2>
+        <p>Every treatment is mapped and tailored to your features, so the result looks effortlessly natural — never done.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 14c3-4 7-5 8-5s5 1 8 5M6 12c1-.8 3-.8 4 0M14 12c1-.8 3-.8 4 0"/></svg></div>
+          <h3>Microblading &amp; Hairstroke Brows</h3>
+          <p>Fine, realistic strokes that rebuild natural fullness — perfect for sparse, thin or over-plucked brows.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 13c2.5-3 5.5-4 8-4s5.5 1 8 4"/><ellipse cx="12" cy="13" rx="7" ry="2.3" fill="currentColor" opacity=".18" stroke="none"/></svg></div>
+          <h3>Powder &amp; Combination Brows</h3>
+          <p>Soft, shaded definition — on its own or blended with hairstrokes for a fuller, longer-lasting finish.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12s3-7 9-7 9 7 9 7-3 7-9 7-9-7-9-7z"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+          <h3>Brow Correction &amp; Reconstruction</h3>
+          <p>Reshaping and rebuilding uneven, faded or previously-tattooed brows back to natural balance.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3a9 9 0 1 0 9 9c-2 0-3-1-3-3s1-3 1-5c-2 1-4 0-4-2z"/></svg></div>
+          <h3>Skin Treatments</h3>
+          <p>Treatments to refresh and rejuvenate your complexion, keeping your skin healthy and glowing between visits.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="quiz">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">2-minute pre-consultation</span>
+        <h2>Find your ideal brow treatment.</h2>
+        <p>Answer three quick questions and we'll suggest the treatment that suits you — then book your consultation with everything we need already noted.</p>
+      </div>
+      <div class="quiz-card reveal">
+        <div class="qprog"><span class="d on"></span><span class="d"></span><span class="d"></span></div>
+
+        <div class="qstep on" data-step="0">
+          <div class="q">How would you describe your brows right now?</div>
+          <div class="qopts">
+            <div class="qopt" data-v="sparse">Sparse, thin or over-plucked <span class="ar">→</span></div>
+            <div class="qopt" data-v="uneven">Uneven or asymmetric <span class="ar">→</span></div>
+            <div class="qopt" data-v="faded">Old brow tattoo that's faded <span class="ar">→</span></div>
+            <div class="qopt" data-v="full">Full, but need shape &amp; definition <span class="ar">→</span></div>
+          </div>
+        </div>
+
+        <div class="qstep" data-step="1">
+          <div class="q">What finish do you love?</div>
+          <div class="qopts">
+            <div class="qopt" data-v="natural">Natural &amp; hair-like <span class="ar">→</span></div>
+            <div class="qopt" data-v="soft">Soft &amp; powdery <span class="ar">→</span></div>
+            <div class="qopt" data-v="bold">Full &amp; defined <span class="ar">→</span></div>
+          </div>
+        </div>
+
+        <div class="qstep" data-step="2">
+          <div class="q">Have you had semi-permanent brows before?</div>
+          <div class="qopts">
+            <div class="qopt" data-v="new">No — this would be my first time <span class="ar">→</span></div>
+            <div class="qopt" data-v="topup">Yes — I need a top-up or refresh <span class="ar">→</span></div>
+            <div class="qopt" data-v="correct">Yes — but I'd like it corrected <span class="ar">→</span></div>
+          </div>
+        </div>
+
+        <div class="qresult" id="qresult" aria-live="polite">
+          <span class="tag">Your recommended treatment</span>
+          <h3 id="rname"></h3>
+          <p id="rdesc"></p>
+          <a href="#contact" class="btn btn-camel" id="quizBook">Book this consultation →</a>
+          <div><button class="qback" id="qrestart">↺ Start over</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Real results</span>
+        <h2>Brows we've transformed.</h2>
+        <p>A glimpse of recent work — natural, symmetrical and suited to each client.</p>
+      </div>
+      <div class="gal">
+        <figure class="reveal"><img src="assets/w1.jpg" alt="Natural brow transformation" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/w2.jpg" alt="Hairstroke brow result" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/w3.jpg" alt="Defined natural brow result" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:var(--paper);border-top:1px solid var(--line-l);border-bottom:1px solid var(--line-l)">
+    <div class="wrap" style="max-width:800px;text-align:center">
+      <span class="kicker reveal">About NaturalLook</span>
+      <h2 class="reveal" style="font-size:clamp(2rem,4.6vw,3.1rem);margin:.7rem 0 1.2rem">Six years of precision, 2,000+ happier mornings.</h2>
+      <p class="reveal" style="color:var(--ink2);font-size:1.08rem;margin-bottom:1rem">NaturalLook is a private brow and skin studio in Bradford, built on a simple promise: transform your brows with precision and genuine care, so you can stop worrying about them for good.</p>
+      <p class="reveal" style="color:var(--ink2);font-size:1.08rem">With 6+ years of experience and over 2,000 happy clients, every appointment is unhurried, honest and shaped around what will truly suit you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head left reveal">
+        <span class="kicker">Book</span>
+        <h2>Book your brows in.</h2>
+      </div>
+      <div class="c-grid">
+        <form class="reveal" id="book" novalidate>
+          <div class="formnote" id="formnote">Thank you — your request is ready. We'll be in touch to confirm your consultation and appointment.</div>
+          <div class="row2">
+            <div class="fld"><label for="n">Name</label><input id="n" name="name" type="text" required placeholder="Your name"></div>
+            <div class="fld"><label for="p">Phone</label><input id="p" name="phone" type="tel" required placeholder="Mobile number"></div>
+          </div>
+          <div class="fld"><label for="t">Treatment</label>
+            <select id="t" name="treatment">
+              <option>Microblading / Hairstroke brows</option>
+              <option>Powder / Combination brows</option>
+              <option>Brow correction / reconstruction</option>
+              <option>Top-up / refresh</option>
+              <option>Skin treatment</option>
+              <option>Not sure — need advice</option>
+            </select>
+          </div>
+          <div class="fld"><label for="m">Message</label><textarea id="m" name="message" rows="3" placeholder="Tell us what you're after…"></textarea></div>
+          <button type="submit" class="btn btn-camel" style="width:100%;justify-content:center">Request appointment</button>
+          <p style="text-align:center;margin-top:.9rem;font-size:.86rem;color:rgba(250,246,239,.7)">Prefer to message? Call or text <a href="tel:+447446153047" style="color:var(--camel);font-weight:600">07446 153047</a></p>
+        </form>
+
+        <div class="c-info reveal">
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Studio</b><span>2 Winslow Road, Bradford</span></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><b>Call or text</b><a href="tel:+447446153047">07446 153047</a></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div><div><b>Email</b><a href="mailto:l.bezubik@gmail.com">l.bezubik@gmail.com</a></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div><div><b>Facebook</b><a href="https://www.facebook.com/lbbeautyaesthetics/" target="_blank" rel="noopener">NaturalLook</a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <span class="mark"><b>NaturalLook</b><span style="color:var(--camel)">Brows · Skin · Bradford</span></span>
+        <p>Transforming brows &amp; skin with precision and care. 6+ years' experience, 2,000+ happy clients.</p>
+        <div class="f-social">
+          <a href="https://www.facebook.com/lbbeautyaesthetics/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="mailto:l.bezubik@gmail.com" aria-label="Email"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></a>
+        </div>
+      </div>
+      <div class="f-cols">
+        <div class="f-col"><h5>Treatments</h5><a href="#services">Microblading</a><a href="#services">Powder brows</a><a href="#services">Correction</a><a href="#services">Skin</a></div>
+        <div class="f-col"><h5>Studio</h5><span>2 Winslow Road</span><span>Bradford</span></div>
+        <div class="f-col"><h5>Book</h5><a href="tel:+447446153047">07446 153047</a><a href="#quiz">Pre-consultation</a></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 NaturalLook. All rights reserved.</span>
+      <span>Bradford, West Yorkshire</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>12)};onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var sheet=document.getElementById('msheet');
+  document.getElementById('burger').addEventListener('click',function(){sheet.classList.add('on')});
+  document.getElementById('mclose').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.querySelectorAll('.mlink').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('on')})});
+
+  // quiz
+  var answers={},step=0;
+  var steps=document.querySelectorAll('.qstep');
+  var dots=document.querySelectorAll('.qprog .d');
+  function show(i){steps.forEach(function(s,n){s.classList.toggle('on',n===i)});dots.forEach(function(d,n){d.classList.toggle('on',n<=i)});document.getElementById('qresult').classList.remove('on')}
+  function finish(){
+    var a=answers[0],b=answers[1],c=answers[2],key;
+    if(c==='correct'||a==='faded') key='correct';
+    else if(b==='natural') key=(a==='full')?'combo':'micro';
+    else if(b==='soft') key='powder';
+    else key='combo';
+    if(c==='topup') key='topup';
+    var r={
+      micro:{n:'Microblading / Hairstroke Brows',d:'Fine, hand-drawn strokes rebuild natural fullness where brows are sparse — the most realistic, hair-like finish.',t:'Microblading / Hairstroke brows'},
+      powder:{n:'Powder Brows',d:'A soft, misted shade gives an even, makeup-ready brow that lasts beautifully — ideal if you love a filled-in look.',t:'Powder / Combination brows'},
+      combo:{n:'Combination Brows',d:'Hairstrokes for realism blended with soft shading for definition — the best of both, with full, lasting shape.',t:'Powder / Combination brows'},
+      correct:{n:'Brow Correction & Reconstruction',d:'We’ll assess your existing or faded brows and rebuild balanced, natural shape — a consultation confirms the plan.',t:'Brow correction / reconstruction'},
+      topup:{n:'Top-up / Refresh',d:'A refresh appointment to re-define colour and crispness and keep your brows looking their best.',t:'Top-up / refresh'}
+    }[key];
+    document.getElementById('rname').textContent=r.n;
+    document.getElementById('rdesc').textContent=r.d;
+    steps.forEach(function(s){s.classList.remove('on')});
+    dots.forEach(function(d){d.classList.add('on')});
+    document.getElementById('qresult').classList.add('on');
+    var sel=document.getElementById('t');
+    for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===r.t){sel.selectedIndex=i;break;}}
+  }
+  document.querySelectorAll('.qstep').forEach(function(st){
+    var idx=+st.dataset.step;
+    st.querySelectorAll('.qopt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        answers[idx]=opt.dataset.v;
+        if(idx<steps.length-1){step=idx+1;show(step)} else finish();
+      });
+    });
+  });
+  document.getElementById('qrestart').addEventListener('click',function(){answers={};step=0;show(0)});
+
+  var form=document.getElementById('book');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return;}
+    document.getElementById('formnote').classList.add('on');
+    form.querySelector('button[type="submit"]').textContent='Request sent — we’ll be in touch';
+    document.getElementById('formnote').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
